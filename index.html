@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <meta name="theme-color" content="#05070f" />
+    <meta name="description" content="Tuğla Kıran — tarayıcıda oynanan, TypeScript ile yazılmış bir breakout oyunu." />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230b1023'/><rect x='5' y='6' width='10' height='5' rx='1' fill='%2338bdf8'/><rect x='17' y='6' width='10' height='5' rx='1' fill='%23a78bfa'/><circle cx='16' cy='19' r='3' fill='white'/><rect x='9' y='25' width='14' height='3' rx='1.5' fill='%2322d3ee'/></svg>"
+    />
+    <title>Tuğla Kıran</title>
+  </head>
+  <body>
+    <canvas
+      id="game"
+      aria-label="Tuğla Kıran oyunu. Ok tuşları veya fare ile raketi yönetin, boşluk ile topu atın, P ile duraklatın, M ile sesi kapatın."
+    ></canvas>
+    <p class="sr-only">Klavye: sol ve sağ ok veya A ve D, boşluk tuşu topu atar, P duraklatır, M sesi açıp kapatır.</p>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
